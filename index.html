@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Digital</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <style>
+        /* -------------------- CONFIGURACIÓN GENERAL -------------------- */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #2c2c44;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 20px auto;
+            background-color: #3a3a5a;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(180, 50, 255, 0.3);
+            min-height: 400px;
+        }
+
+        /* -------------------- CABECERA -------------------- */
+        header {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(176, 96, 255, 0.3)), 
+                url('banner.png'); /* REEMPLAZA CON EL NOMBRE DE TU IMAGEN */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 4rem 0; /* Un poco más de espacio */
+    text-align: center;
+    border-bottom: 6px solid #b060ff;
+}
+
+header h1 { 
+    font-size: 3.5em; 
+    margin: 0; 
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7); /* Sombra más fuerte para leer mejor */
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 1.2em;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+}
+
+        /* -------------------- NAVEGACIÓN -------------------- */
+        nav {
+            background-color: #3a3a5a;
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid #b060ff;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        nav ul li a:hover, nav ul li a.active {
+            color: #AEA8FF;
+            border-bottom: 2px solid #AEA8FF;
+        }
+
+        /* -------------------- CONTROL DE SECCIONES -------------------- */
+        .content-section {
+            display: none; /* Oculta todas las secciones por defecto */
+        }
+
+        .content-section.active {
+            display: block; /* Solo muestra la sección activa */
+        }
+
+        /* -------------------- ESTÉTICA DE TARJETAS (SEMANA 2) -------------------- */
+        .recursos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 20px 0;
+        }
+
+        .recurso-card {
+            background-color: #4a4a6e;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            border: 2px solid #9340d8;
+        }
+
+        .img-evidencia {
+            width: 100%;
+            border-radius: 8px;
+            border: 2px solid #b060ff;
+            margin-bottom: 15px;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid #b060ff;
+            margin-bottom: 15px;
+        }
+
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+
+        h2 { color: #b060ff; text-align: center; border-bottom: 2px dashed #9340d8; padding-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="animate__animated animate__fadeIn">Portafolio Digital</h1>
+        <p>Desarrollo de Contenidos Digitales y Multimediales</p>
+        <p><strong>Estudiantes:</strong> Javier León & Yisel Mayorga</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a onclick="showSection('semana1')" id="nav-semana1">Semana 1</a></li>
+            <li><a onclick="showSection('semana2')" id="nav-semana2">Semana 2</a></li>
+            <li><a onclick="showSection('referencias')" id="nav-referencias">Referencias</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="semana1" class="content-section active animate__animated animate__fadeIn">
+    <h2>Semana 1: Fundamentos y Reflexión</h2>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 12px; border-left: 5px solid #AEA8FF; margin-bottom: 20px;">
+        <h3 style="color: #AEA8FF; margin-top: 0;">Fundamentos del Diseño de Contenidos Digitales</h3>
+        <p>El diseño de contenidos digitales se basa en la creación de materiales que no solo informan, sino que facilitan la adquisición de conocimientos mediante la combinación de texto, imagen y sonido de forma equilibrada.</p>
+    </div>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 12px; border-left: 5px solid #b060ff; margin-bottom: 20px;">
+        <h3 style="color: #b060ff; margin-top: 0;">Principios del Diseño Multimedia (Teoría de Mayer)</h3>
+        <p>Aplicamos principios como el de <strong>Coherencia</strong> (evitar elementos decorativos irrelevantes) y <strong>Contigüidad Espacial</strong> (presentar palabras e imágenes relacionadas juntas) para reducir la carga cognitiva del usuario.</p>
+    </div>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 12px; border-left: 5px solid #9340d8; margin-bottom: 20px;">
+        <h3 style="color: #9340d8; margin-top: 0;">Tendencias Globales en Diseño Interactivo</h3>
+        <p>Actualmente, el diseño se enfoca en el <em>Minimalismo</em>, la <em>Microinteracción</em> y el diseño centrado en el usuario (UX), permitiendo experiencias más rápidas, accesibles y estéticamente limpias.</p>
+    </div>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 12px; border-left: 5px solid #AEA8FF; margin-bottom: 20px;">
+        <h3 style="color: #AEA8FF; margin-top: 0;">Rol del Programador y el Usuario</h3>
+        <p>El programador actúa como un facilitador técnico que garantiza la funcionalidad, mientras que el usuario es el centro del ecosistema, cuya retroacción define la evolución de la herramienta digital.</p>
+    </div>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 12px; border-left: 5px solid #b060ff; margin-bottom: 20px;">
+        <h3 style="color: #b060ff; margin-top: 0;">Licenciamiento de Contenidos</h3>
+        <p>Es fundamental el uso de licencias (como las de YouTube o Creative Commons) para asegurar la autoría de los recursos y promover el uso ético y legal de los contenidos en la red.</p>
+    </div>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 12px; border-left: 5px solid #9340d8; margin-bottom: 20px;">
+        <h3 style="color: #9340d8; margin-top: 0;">Importancia en la Educación</h3>
+        <p>Los contenidos digitales permiten un aprendizaje ubicuo (en cualquier lugar y tiempo) y personalizado, rompiendo las barreras del aula tradicional y fomentando la autonomía del estudiante.</p>
+    </div>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 20px; border-radius: 12px; border-left: 5px solid #AEA8FF; margin-bottom: 20px;">
+        <h3 style="color: #AEA8FF; margin-top: 0;">Ejemplos de Buenas Prácticas</h3>
+        <p>Un buen diseño debe ser accesible (buen contraste), responsive (adaptable a móviles) y debe citar siempre sus fuentes originales para mantener la integridad académica.</p>
+    </div>
+
+</section>
+              
+
+
+
+        <section id="semana2" class="content-section animate__animated animate__fadeIn">
+    <h2>Semana 2: Creación de Contenido</h2>
+    <div class="recursos-grid">
+        
+        <div class="recurso-card animate__animated animate__fadeInUp">
+            <h3>Presentación Introductoria - Javier</h3>
+            <a href="https://www.canva.com/design/DAHD_1V7PRo/w8oj-PjneOZGc0sBk5oBsA/view?utm_content=DAHD_1V7PRo&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hfab29867ff" target="_blank">
+                <img src="presentacionjavier.jpeg" alt="Presentación Javier" class="img-evidencia">
+            </a>
+            <p>Desarrollo de Contenido Digitales.</p>
+        </div>
+
+        <div class="recurso-card animate__animated animate__fadeInUp" style="animation-delay: 0.1s;">
+            <h3>Presentación Introductoria - Yisel</h3>
+            <a href="TU_LINK_AQUI" target="_blank">
+                <img src="presentacionyisel.jpeg" alt="Presentación Yisel" class="img-evidencia">
+            </a>
+            <p>Desarrollo de Contenido Digitales.</p>
+        </div>
+
+        <div class="recurso-card animate__animated animate__fadeInUp" style="animation-delay: 0.2s;">
+            <h3>Matriz de Planeación</h3>
+            <a href="https://drive.google.com/file/d/1nj9VD4jHAFUQd9GsxXxHceUe8hNKt2M0/view?usp=sharing" target="_blank">
+                <img src="matriz.jpeg" alt="Matriz Word" class="img-evidencia">
+            </a>
+            <p>Diseño de Matriz de Planeación.</p>
+        </div>
+
+        <div class="recurso-card animate__animated animate__fadeInUp" style="animation-delay: 0.3s;">
+            <h3>Infografía Interactiva</h3>
+            <a href="https://www.canva.com/design/DAHBl0_4Buo/ju2TQ_SnkhBfW0i4HQf3ow/view?utm_content=DAHBl0_4Buo&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h7d1cbd27bc" target="_blank">
+                <img src="miniaturainfo.jpeg" alt="Infografía" class="img-evidencia">
+            </a>
+            <p>Recurso visual dinámico.</p>
+        </div>
+
+        <div class="recurso-card animate__animated animate__fadeInUp" style="animation-delay: 0.4s;">
+            <h3>Video Educativo</h3>
+            <a href="https://youtu.be/AegbGw4NsX8" target="_blank">
+                <div style="position: relative;">
+                    <img src="miniatura.png" alt="Ver video en YouTube" class="img-evidencia" style="cursor: pointer;">
+                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 50px; color: rgba(255,255,255,0.8); pointer-events: none;">▶</div>
+                </div>
+            </a>
+            <p>Haz clic para ver en YouTube.</p>
+        </div>
+
+        <div class="recurso-card animate__animated animate__fadeInUp" style="animation-delay: 0.5s;">
+            <h3>IA Generativa: Sostenibilidad</h3>
+            <a href="https://youtu.be/y2erBv2RkRA" target="_blank">
+                <div style="position: relative;">
+                    <img src="miniatura2.png" alt="Ver video en YouTube" class="img-evidencia" style="cursor: pointer;">
+                    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 50px; color: rgba(255,255,255,0.8); pointer-events: none;">▶</div>
+                </div>
+            </a>
+            <p>Haz clic para ver en YouTube.</p>
+        </div>
+
+    </div> </section> 
+</section>
+
+
+        <section id="referencias" class="content-section animate__animated animate__fadeIn">
+    <h2>Referencias y Uso de IA</h2>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 25px; border-radius: 12px; border-left: 5px solid #AEA8FF; margin-bottom: 20px;">
+        <h3 style="color: #AEA8FF; margin-top: 0;">Herramientas de Desarrollo y Diseño</h3>
+        <ul style="color: #e0e0e0; list-style-type: square;">
+            <li><strong>Canva:</strong> Utilizada para el diseño de la infografía interactiva y miniaturas de video.</li>
+            <li><strong>YouTube Studio:</strong> Plataforma para la gestión de contenido audiovisual y configuración de licencias.</li>
+            <li><strong>Visual Studio Code:</strong> Entorno de desarrollo para la programación del portafolio en HTML5 y CSS3.</li>
+            <li><strong>Animate.css:</strong> Librería de terceros para las transiciones y animaciones visuales del sitio.</li>
+        </ul>
+    </div>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 25px; border-radius: 12px; border-left: 5px solid #b060ff; margin-bottom: 20px;">
+        <h3 style="color: #b060ff; margin-top: 0;">Uso Consciente y Ético de la IA</h3>
+        <p>En este proyecto se integró el uso de <strong>IA Generativa (Gemini/ChatGPT)</strong> como asistente de co-creación bajo los siguientes parámetros éticos:</p>
+        <ul style="color: #e0e0e0;">
+            <li><strong>Optimización de Código:</strong> Se utilizó la IA para depurar la estructura del portafolio y asegurar la responsividad.</li>
+            <li><strong>Curaduría de Contenido:</strong> La IA ayudó a sintetizar los puntos clave de la Teoría de Mayer, asegurando que la información fuera técnica y precisa.</li>
+            <li><strong>Verificación Humana:</strong> Todo el contenido generado por IA fue revisado, editado y validado por los estudiantes para garantizar que refleje nuestro aprendizaje real.</li>
+        </ul>
+    </div>
+
+    <div style="background: rgba(0,0,0,0.2); padding: 25px; border-radius: 12px; border-left: 5px solid #9340d8;">
+        <h3 style="color: #9340d8; margin-top: 0;">Fuentes y Licenciamiento</h3>
+        <p>Los recursos presentados cumplen con las normativas de propiedad intelectual:</p>
+        <ul style="color: #e0e0e0;">
+            <li>Mayer, R. E. (2005). <em>The Cambridge Handbook of Multimedia Learning</em>. Cambridge University Press.</li>
+            <li>Licencias de YouTube: Todos los videos cuentan con <strong>Licencia Estándar de YouTube</strong> con permiso de incorporación habilitado.</li>
+            <li>Imágenes de autoría propia: Capturas de pantalla y evidencias recolectadas durante las sesiones de clase.</li>
+        </ul>
+    </div>
+</section>
+    </main>
+
+    <script>
+        function showSection(sectionId) {
+            // 1. Ocultar todas las secciones
+            const sections = document.querySelectorAll('.content-section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // 2. Quitar el estado activo de todos los enlaces de navegación
+            const navLinks = document.querySelectorAll('nav ul li a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+
+            // 3. Mostrar la sección seleccionada
+            const activeSection = document.getElementById(sectionId);
+            activeSection.classList.add('active');
+
+            // 4. Marcar la pestaña como activa
+            document.getElementById('nav-' + sectionId).classList.add('active');
+        }
+        
+        // Inicializar la pestaña de Semana 1 como activa visualmente al cargar
+        window.onload = function() {
+            document.getElementById('nav-semana1').classList.add('active');
+        };
+    </script>
+
+</body>
+</html>
